@@ -1,5 +1,0 @@
-Add this permission inside the <manifest> element in android/app/src/main/AndroidManifest.xml (above <application>):
-
-<uses-permission android:name="android.permission.SEND_SMS" />
-
-Do not put it inside <application>. The app requests SMS permission at runtime too.
